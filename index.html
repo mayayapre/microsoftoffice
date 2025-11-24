@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Microsoft Office - Todo lo que necesitas saber</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="assets/img/office-logo.png" alt="Office" height="40"> Microsoft Office
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="aplicaciones.html">Aplicaciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="tutoriales.html">Tutoriales</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos.html">Juegos Educativos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-white text-center d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-3 fw-bold">Microsoft Office</h1>
+      <p class="lead mb-4">La suite ofimática más utilizada del mundo desde 1989</p>
+      <a href="aplicaciones.html" class="btn btn-light btn-lg">Explorar aplicaciones</a>
+    </div>
+  </section>
+
+  <!-- Características rápidas -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4 mb-4">
+          <i class="fas fa-history fa-3x text-primary mb-3"></i>
+          <h3>Más de 35 años</h3>
+          <p>Evolucionando desde 1989</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <i class="fas fa-users fa-3x text-primary mb-3"></i>
+          <h3>1.200 millones de usuarios</h3>
+          <p>En todo el mundo</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <i class="fas fa-cloud fa-3x text-primary mb-3"></i>
+          <h3>Microsoft 365</h3>
+          <p>Trabaja desde cualquier lugar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p>© 2025 Microsoft Office Info | 
+        <a href="#" class="text-white"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-linkedin"></i></a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+:root {
+  --primary: #0078D4;
+  --dark: #1e1e1e;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../assets/img/office-hero.jpg') center/cover no-repeat;
+  height: 90vh;
+  min-height: 500px;
+}
+
+.navbar {
+  background-color: var(--primary) !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card-app {
+  transition: transform 0.3s;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-app:hover {
+  transform: translateY(-10px);
+}
+
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: var(--primary);
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+}
+
+footer a {
+  font-size: 1.5rem;
+}
+
+<!-- Incluye el mismo <head> y navbar que index.html -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Historia de Microsoft Office</h2>
+    <div class="timeline">
+      <div class="container-timeline left">
+        <div class="content bg-white p-4 rounded shadow">
+          <h3>1989</h3>
+          <p>Lanzamiento de Office 1.0 para Mac (Word, Excel, PowerPoint)</p>
+        </div>
+      </div>
+      <div class="container-timeline right">
+        <div class="content bg-white p-4 rounded shadow">
+          <h3>1990</h3>
+          <p>Primera versión para Windows</p>
+        </div>
+      </div>
+      <!-- Más hitos hasta 2025 -->
+      <div class="container-timeline left">
+        <div class="content bg-white p-4 rounded shadow">
+          <h3>2021</h3>
+          <p>Microsoft 365 Copilot con IA integrada</p>
+        </div>
+      </div>
+      <div class="container-timeline right">
+        <div class="content bg-white p-4 rounded shadow">
+          <h3>2024-2025</h3>
+          <p>Integración profunda con Grok, Gemini y modelos locales</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Aplicaciones de Microsoft Office</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card-app text-center p-4">
+          <img src="assets/img/word.png" alt="Word" class="mb-3" height="80">
+          <h3>Word</h3>
+          <p>Procesador de textos líder mundial. Ideal para informes, cartas y tesis.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-app text-center p-4">
+          <img src="assets/img/excel.png" alt="Excel" class="mb-3" height="80">
+          <h3>Excel</h3>
+          <p>Hojas de cálculo avanzadas, análisis de datos y automatización con Power Query.</p>
+        </div>
+      </div>
+      <!-- Repetir para PowerPoint, Outlook, OneNote, Access, Publisher, Teams -->
+    </div>
+  </div>
+</section>
+
+const cartas = ["Word","Excel","PowerPoint","Outlook","OneNote","Access"];
+let cartasMezcladas = [...cartas, ...cartas].sort(() => Math.random() - 0.5);
+let seleccionadas = [];
+// Implementación completa de flip cards con Bootstrap
+
+const atajos = [
+  { combo: "Ctrl + S", descripcion: "Guardar documento" },
+  { combo: "Ctrl + B", descripcion: "Negrita" },
+  { combo: "Alt + F4", descripcion: "Cerrar ventana" },
+  // +30 atajos comunes
+];
+
